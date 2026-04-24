@@ -1,0 +1,9 @@
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\bin\Debug\fa.csv
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\bin\Debug\telepules.csv
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\bin\Debug\NagyFak.exe.config
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\bin\Debug\NagyFak.exe
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\bin\Debug\NagyFak.pdb
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\obj\Debug\NagyFak.csproj.AssemblyReference.cache
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\obj\Debug\NagyFak.csproj.CoreCompileInputs.cache
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\obj\Debug\NagyFak.exe
+C:\Users\Heroesvolgy\Desktop\Vizsgafeladat\Konzol\NagyFak\NagyFak\obj\Debug\NagyFak.pdb

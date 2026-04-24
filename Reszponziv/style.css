@@ -1,0 +1,9 @@
+.active{
+    color: rgb(100, 100, 100);
+}
+
+.start{
+    background-image: url(képek/10.jpg);
+    background-size: cover;
+    height: 100vh;
+}
